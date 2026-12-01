@@ -44,9 +44,14 @@ jobs:
 
       - name: Install dependencies
         run: flutter pub get
+      - name: Copy google-services.json to android/app
+        run: |
+          mkdir -p android/app
+          cp google-services.json android/app/google-services.json
 
       - name: Build release APK
         run: flutter build apk --release
+      
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
