@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300276224829",
+    "project_id": "al-kaleej-gsm",
+    "storage_bucket": "al-kaleej-gsm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300276224829:android:bcdf22c924b5a3af44ab54",
+        "android_client_info": {
+          "package_name": "com.alkaleej.gsm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjlBiVUQ0RyV-ENSlhNziwLwIr9E5pDkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
